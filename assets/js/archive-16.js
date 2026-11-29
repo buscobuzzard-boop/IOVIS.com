@@ -1,0 +1,1 @@
+(()=>{const b=document.getElementById('reconcile62'),r=document.getElementById('receipt62');function reveal(){r.hidden=false;b.disabled=true;b.textContent='Directory reconciled';try{localStorage.setItem('jovian62-receipt','1')}catch(e){}}b.addEventListener('click',reveal);try{if(localStorage.getItem('jovian62-receipt')==='1')reveal()}catch(e){}})();

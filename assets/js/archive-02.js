@@ -1,0 +1,1 @@
+(()=>{const v=document.querySelector('#intro video');if(!v)return;function intro(){if(location.hash==='#intro'){v.currentTime=0;v.play().catch(()=>{});}}window.addEventListener('hashchange',intro);v.addEventListener('ended',()=>{if(location.hash==='#intro')location.hash='home'});intro()})();

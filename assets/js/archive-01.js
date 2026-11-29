@@ -1,0 +1,1 @@
+window.addEventListener('hashchange',function(){document.querySelectorAll('video,audio').forEach(function(v){if(!v.closest(location.hash && /^#[\w-]+$/.test(location.hash)?location.hash:'#home'))v.pause();});});
